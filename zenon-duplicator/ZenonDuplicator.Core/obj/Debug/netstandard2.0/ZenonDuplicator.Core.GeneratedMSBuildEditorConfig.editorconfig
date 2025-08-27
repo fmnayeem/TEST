@@ -1,0 +1,5 @@
+is_global = true
+build_property.RootNamespace = ZenonDuplicator.Core
+build_property.ProjectDir = /workspace/zenon-duplicator/ZenonDuplicator.Core/
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 

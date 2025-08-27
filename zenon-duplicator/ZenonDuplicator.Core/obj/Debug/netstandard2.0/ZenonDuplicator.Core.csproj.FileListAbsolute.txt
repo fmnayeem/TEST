@@ -1,0 +1,11 @@
+/workspace/zenon-duplicator/ZenonDuplicator.Core/obj/Debug/netstandard2.0/ZenonDuplicator.Core.csproj.AssemblyReference.cache
+/workspace/zenon-duplicator/ZenonDuplicator.Core/obj/Debug/netstandard2.0/ZenonDuplicator.Core.GeneratedMSBuildEditorConfig.editorconfig
+/workspace/zenon-duplicator/ZenonDuplicator.Core/obj/Debug/netstandard2.0/ZenonDuplicator.Core.AssemblyInfoInputs.cache
+/workspace/zenon-duplicator/ZenonDuplicator.Core/obj/Debug/netstandard2.0/ZenonDuplicator.Core.AssemblyInfo.cs
+/workspace/zenon-duplicator/ZenonDuplicator.Core/obj/Debug/netstandard2.0/ZenonDuplicator.Core.csproj.CoreCompileInputs.cache
+/workspace/zenon-duplicator/ZenonDuplicator.Core/obj/Debug/netstandard2.0/ZenonDuplicator.Core.sourcelink.json
+/workspace/zenon-duplicator/ZenonDuplicator.Core/bin/Debug/netstandard2.0/ZenonDuplicator.Core.deps.json
+/workspace/zenon-duplicator/ZenonDuplicator.Core/bin/Debug/netstandard2.0/ZenonDuplicator.Core.dll
+/workspace/zenon-duplicator/ZenonDuplicator.Core/bin/Debug/netstandard2.0/ZenonDuplicator.Core.pdb
+/workspace/zenon-duplicator/ZenonDuplicator.Core/obj/Debug/netstandard2.0/ZenonDuplicator.Core.dll
+/workspace/zenon-duplicator/ZenonDuplicator.Core/obj/Debug/netstandard2.0/ZenonDuplicator.Core.pdb
